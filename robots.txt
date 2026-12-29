@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ritikramaiya.github.io/yhmalundo/sitemap.xml
